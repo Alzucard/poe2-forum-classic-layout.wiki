@@ -1,0 +1,31 @@
+# FAQ
+
+**Is this safe? Does it collect anything?**
+It only talks to pathofexile2.com, with the same requests the forum's own pages make, and stores its data in your browser ([[Settings and Data]]). It asks for no extension permissions. The code is short and readable: `content.js`, `page-guard.js` and `styles.css`.
+
+**Is it allowed?**
+It's unofficial and uses undocumented endpoints; GGG's Terms of Use restrict automated access. Read the [disclaimer](https://github.com/Alzucard/poe2-forum-classic-layout#disclaimer) and decide for yourself.
+
+**The list looks like the normal forum again.**
+The forum may have changed. Check the **Forum compatibility** badge in the README: if it's red, the daily test has noticed and a fix is needed. Otherwise reload the extension in `chrome://extensions` and the tab.
+
+**A topic I replied to isn't in *Replied to*.**
+Check your forum name (the extension asks for it, or reads it from the header), and see [[Limits]]: only loaded topics and up to 600 top-level replies per topic are searched.
+
+**"last reply …" stays on screen for a while.**
+The first visit scans replies of topics it hasn't seen; later visits are near-instant.
+
+**"Show more comments…" does nothing.**
+A forum bug, also without the extension. See [[Forum Quirks]].
+
+**A reply I folded stays folded.**
+The forum remembers folds. Click *Click to expand*.
+
+**Where is the compact toggle?**
+On thread pages, bottom-right. See [[Thread View]].
+
+**Firefox?**
+Not supported.
+
+**Found a bug?**
+[Open an issue](https://github.com/Alzucard/poe2-forum-classic-layout/issues) with the page URL, what you expected and what happened. Screenshots help.

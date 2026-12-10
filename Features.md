@@ -1,0 +1,47 @@
+# Features
+
+Everything below works on `pathofexile2.com/community`. Thread pages are covered in [[Thread View]].
+
+## Topic list
+
+- **Tabs:** *Latest activity*, *New*, *Top*, *Most replies*. Pinned topics stay on top.
+- **Rows** show the title, the author with the topic's votes next to them, and on the right the reply count and the time of the last reply.
+- **NEW** badge on topics created in the last 6 hours.
+- **Unread dot** on topics you haven't opened, and a **+N** after the reply count when a topic you've read has new replies.
+- **Show more** reveals the list 50 rows at a time.
+
+## Side panel
+
+- **+ New thread** opens the forum's own new-post page.
+- **Categories** with the forum's real topic count for each.
+- **Views:** *Unread*, *Bookmarked*, *My posts* and *Replied to*. They combine: e.g. Unread + Replied to shows threads you took part in that have news.
+
+*My posts* and *Replied to* need your forum name (`Name#1234`). The extension reads it from the profile link in the site header, or asks once and remembers it. A name without `#1234` matches any discriminator.
+
+## Filters
+
+Above the list: a **text filter** (title, the start of the post, and author) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). **Clear filters** resets both.
+
+## Bookmarks and read state
+
+Hover a topic to show the bookmark button. *Mark all read* marks every loaded topic of the current list as read. Both are stored in your browser only.
+
+## Bug Reports
+
+The forum has no bug tag, so *Bug Reports* is a virtual category built from:
+
+- titles that start with `[Bug]` or `[Bug Report]` (also `(Bug)`, case-insensitive), and
+- topics you labelled yourself with the bug button that appears on hover.
+
+**+ Bug report** opens the forum's new-post page with `[Bug] ` already in the title. The post itself is filed under the forum's real *Feedback* tag; *Bug Reports* only exists in browsers running this extension.
+
+## Display
+
+The *Display* menu holds:
+
+- **Density:** comfortable or compact rows.
+- **Font:** forum default or a system font (e.g. Verdana, Monospace). It applies to the list and to thread pages.
+
+## Shared theme
+
+Thread pages and the new/edit post forms get the same colours and spacing as the list, so every forum page looks like one site.
