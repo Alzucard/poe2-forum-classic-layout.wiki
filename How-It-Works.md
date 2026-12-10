@@ -16,7 +16,7 @@ No build step, no dependencies, no background worker, no extension permissions. 
 The forum's feed doesn't say when a topic last got a reply. The extension reads the same internal endpoints the site itself uses:
 
 - `GET /internal-api/community/posts?limit=100&offset=…&sort=new|top` — topic lists, 100 per request. Each list loads the **300 newest** topics plus the **100 most-voted**.
-- `GET /internal-api/community/posts?limit=1&tags[]=<category>` — only to read a category's real total from the pagination data. A failed total is asked for once more a second later.
+- `GET /internal-api/community/posts?limit=1&tags[]=<category>` — only to read a category's real total from the pagination data. A failed total is asked for once more a second later. Each total is reused for 10 minutes, so moving between pages doesn't ask for them again.
 - `GET /internal-api/community/posts/<id>/comments?sort=new&offset=…` — a topic's replies, 30 top-level comments per page (replies nest inside them), up to 20 pages.
 
 ## The reply scan
