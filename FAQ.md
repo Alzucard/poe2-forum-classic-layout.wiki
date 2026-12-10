@@ -25,7 +25,7 @@ The forum remembers folds. Click *Click to expand*.
 On thread pages, bottom-right. See [[Thread View]].
 
 **Firefox?**
-Not supported.
+Yes, Firefox 128 or later: install the `.xpi` from the latest release. See [[Installation]].
 
 **Found a bug?**
 [Open an issue](https://github.com/Alzucard/poe2-forum-classic-layout/issues) with the page URL, what you expected and what happened. Screenshots help.

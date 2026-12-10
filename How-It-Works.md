@@ -4,7 +4,7 @@
 
 | File | Role |
 | --- | --- |
-| `manifest.json` | Manifest V3. Two content scripts on `pathofexile2.com/community*` |
+| `manifest.json` | Manifest V3. Two content scripts on `pathofexile2.com/community*` and `pathofexile2.com/*/community*` (the language versions, such as `/de/community`) |
 | `page-guard.js` | Runs in the page's own JS world at `document_start`. Stops the forum's native "load more" from crashing while the extension's list is on screen ([[Forum Quirks]]) |
 | `content.js` | The extension: loads posts and replies, renders the list under `#poe2x-root`, the side panel, the thread toggle |
 | `styles.css` | The list, the shared theme, and the thread-view levels (`html.poe2x-tc`, `html.poe2x-tc2`) |

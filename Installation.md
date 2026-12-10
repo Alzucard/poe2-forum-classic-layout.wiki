@@ -1,13 +1,19 @@
 # Installation
 
-The extension isn't in the Chrome Web Store. You load it yourself in Developer mode; that takes about a minute.
+The extension isn't in the Chrome Web Store or on addons.mozilla.org. You install it from a GitHub release; that takes about a minute.
 
-## From a release (recommended)
+## Chrome and Edge, from a release (recommended)
 
-1. Download `poe2-forum-classic-layout-<version>.zip` from the [latest release](https://github.com/Alzucard/poe2-forum-classic-layout/releases/latest) and unzip it somewhere permanent (Chrome loads it from that folder every time).
+1. Download `poe2-forum-classic-layout-<version>-chrome.zip` from the [latest release](https://github.com/Alzucard/poe2-forum-classic-layout/releases/latest) and unzip it somewhere permanent (Chrome loads it from that folder every time).
 2. Open `chrome://extensions` (Edge: `edge://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder (the one containing `manifest.json`).
 4. Open <https://pathofexile2.com/community>.
+
+## Firefox
+
+Firefox 128 or later. Open `poe2-forum-classic-layout-<version>-firefox.xpi` from the [latest release](https://github.com/Alzucard/poe2-forum-classic-layout/releases/latest) in Firefox (or drag it into a Firefox window) and click **Add**. The file is signed by Mozilla, so it stays installed after a restart.
+
+If the list doesn't appear, check that the extension may run on pathofexile2.com: `about:addons` → the extension → **Permissions**.
 
 ## From source
 
@@ -19,12 +25,14 @@ Load the cloned folder with **Load unpacked**. The extension itself only needs `
 
 ## Updating
 
-Download the new zip, replace the folder's contents, then click the reload icon on the extension's card in `chrome://extensions` and reload any open forum tabs. Your settings, bookmarks and read state stay: they live in the forum's `localStorage`, not in the extension folder.
+**Firefox:** open the new `.xpi`; Firefox replaces the old version.
+
+**Chrome and Edge:** download the new zip, replace the folder's contents, then click the reload icon on the extension's card in `chrome://extensions` and reload any open forum tabs. Your settings, bookmarks and read state stay: they live in the forum's `localStorage`, not in the extension folder.
 
 ## Removing
 
-Click **Remove** on the extension's card. The data it stored stays in the forum's `localStorage` until you clear site data for pathofexile2.com (see [[Settings and Data]]).
+Click **Remove** on the extension's card (Firefox: `about:addons` → **⋯** → **Remove**). The data it stored stays in the forum's `localStorage` until you clear site data for pathofexile2.com (see [[Settings and Data]]).
 
 ## Browsers
 
-Any Chromium browser with Manifest V3 and Developer mode should work: Chrome and Edge are tested. Firefox is not supported.
+Chrome, Edge and Firefox (128 or later) are tested. Other Chromium browsers with Manifest V3 and Developer mode should work with the Chrome zip. The automated tests run in Chromium only.

@@ -1,6 +1,6 @@
 # PoE2 Forum Classic Layout — Wiki
 
-A Chrome (and Edge) extension that turns the [Path of Exile 2 forum](https://pathofexile2.com/community) into a compact, classic-style forum: a sortable topic list, a side panel with categories and views, and a compact thread view.
+A Chrome, Edge and Firefox extension that turns the [Path of Exile 2 forum](https://pathofexile2.com/community) into a compact, classic-style forum: a sortable topic list, a side panel with categories and views, and a compact thread view.
 
 The [README](https://github.com/Alzucard/poe2-forum-classic-layout#readme) is the short version. This wiki explains how everything works, what the forum itself does wrong, and how the project is tested.
 

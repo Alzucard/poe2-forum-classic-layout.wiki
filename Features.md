@@ -1,6 +1,6 @@
 # Features
 
-Everything below works on `pathofexile2.com/community`. Thread pages are covered in [[Thread View]].
+Everything below works on `pathofexile2.com/community` and its language versions (`/de/community`, `/fr/community`, …); links in the list keep your language. Thread pages are covered in [[Thread View]].
 
 ## Topic list
 
