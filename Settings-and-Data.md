@@ -12,10 +12,12 @@ Everything the extension remembers lives in the forum's own `localStorage` (and 
 | `poe2x:bugs` | Topics you labelled as bug reports |
 | `poe2x:cats` | The forum's category list, so a category page can show the side panel without visiting the landing page first |
 | `poe2x:totals` | Each category's real topic count and when it was read. A count is reused for 10 minutes, then asked for again |
-| `poe2x:replies:<id>` | The reply scan of one topic: reply count, time of the newest reply, who replied, when it was scanned. The 1000 most recently scanned topics are kept |
+| `poe2x:activity` | Last-reply times for *Latest activity*: for each topic, its reply count, the time of its newest reply, and when that was read. An entry is reused until the topic's reply count changes; the 1000 most recently read topics are kept |
 | `poe2x:bugIntent` (sessionStorage) | Set for a moment by **+ Bug report** so the new-post page can prefill `[Bug] ` |
 
-Changes made in one tab are re-read before writing in another, so two open tabs don't overwrite each other's read state or bookmarks.
+Changes made in one tab are re-read before writing in another, so two open tabs don't overwrite each other's read state, bookmarks or last-reply times.
+
+Versions before 1.0.8.1 stored a reply scan per topic under `poe2x:replies:<id>`. The extension deletes those keys when it starts.
 
 ## Resetting
 

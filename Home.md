@@ -14,7 +14,7 @@ The [README](https://github.com/Alzucard/poe2-forum-classic-layout#readme) is th
 | [[Features]] | The topic list, side panel, views, filters, bookmarks and Bug Reports |
 | [[Thread View]] | Compact and extra compact thread pages, and folding replies |
 | [[Settings and Data]] | Every setting, and exactly what is stored in your browser |
-| [[How It Works]] | The forum API it reads, the reply scan, caching and request budget |
+| [[How It Works]] | The forum API it reads, how *Latest activity* finds last replies, caching and request budget |
 | [[Limits]] | What the extension can't know, and why |
 | [[Forum Quirks]] | Bugs and oddities in the forum itself, and how the extension deals with them |
 | [[Development and Testing]] | Project layout, the end-to-end tests, CI and the compatibility badge |

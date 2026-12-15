@@ -32,7 +32,7 @@ Each reply has an invisible full-height collapse strip on its left. The forum al
 
 ## No "last reply" in the feed, no title search
 
-The topic feed has no last-activity time and the API can't search titles. That's why the extension scans replies and filters only loaded topics ([[Limits]]).
+The topic feed has no last-activity time and the API can't search titles. That's why *Latest activity* reads replies itself, and why filters only see loaded topics ([[Limits]]).
 
 ## Occasional refused requests
 

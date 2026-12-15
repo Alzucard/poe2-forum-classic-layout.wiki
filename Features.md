@@ -4,23 +4,23 @@ Everything below works on `pathofexile2.com/community` and its language versions
 
 ## Topic list
 
-- **Tabs:** *Latest activity*, *New*, *Top*, *Most replies*. Pinned topics stay on top.
-- **Rows** show the title, the author with the topic's votes next to them, and on the right the reply count and the time of the last reply.
+- **Tabs:** *New*, *Latest activity* (newest reply first), *Top*, *Most replies*. Pinned topics stay on top.
+- **Rows** show the title, the author with the topic's votes and posting time next to them, and the reply count on the right. On *Latest activity* the time of the last reply is shown there too.
 - **NEW** badge on topics created in the last 6 hours.
 - **Unread dot** on topics you haven't opened, and a **+N** after the reply count when a topic you've read has new replies.
-- **Show more** reveals the list 50 rows at a time.
+- **Show more** loads the next 40 topics from the forum and says how many are left.
 
 ## Side panel
 
 - **+ New thread** opens the forum's own new-post page.
 - **Categories** with the forum's real topic count for each.
-- **Views:** *Unread*, *Bookmarked*, *My posts* and *Replied to*. They combine: e.g. Unread + Replied to shows threads you took part in that have news.
+- **Views:** *Unread*, *Bookmarked* and *My posts*. They combine: e.g. Unread + Bookmarked shows bookmarked threads that have news.
 
-*My posts* and *Replied to* need your forum name (`Name#1234`). The extension reads it from the profile link in the site header, or asks once and remembers it. A name without `#1234` matches any discriminator.
+*My posts* needs your forum name (`Name#1234`). The extension reads it from the profile link in the site header, or asks once and remembers it. A name without `#1234` matches any discriminator.
 
 ## Filters
 
-Above the list: a **text filter** (title, the start of the post, and author) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). **Clear filters** resets both.
+Above the list: a **text filter** (title, the start of the post, and author) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). On *Latest activity* the time range counts a topic's last reply. **Clear filters** resets both.
 
 ## Bookmarks and read state
 

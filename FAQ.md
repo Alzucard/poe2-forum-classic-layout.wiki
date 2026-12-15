@@ -9,11 +9,14 @@ It's unofficial and uses undocumented endpoints; GGG's Terms of Use restrict aut
 **The list looks like the normal forum again.**
 The forum may have changed. Check the **Forum compatibility** badge in the README: if it's red, the daily test has noticed and a fix is needed. Otherwise reload the extension in `chrome://extensions` and the tab.
 
-**A topic I replied to isn't in *Replied to*.**
-Check your forum name (the extension asks for it, or reads it from the header), and see [[Limits]]: only loaded topics and up to 600 top-level replies per topic are searched.
+**An older topic with a new reply isn't on *Latest activity*.**
+Only loaded topics are sorted. Click *Show more* to load older ones. See [[Limits]].
 
 **"last reply …" stays on screen for a while.**
-The first visit scans replies of topics it hasn't seen; later visits are near-instant.
+*Latest activity* reads the replies of topics it doesn't know yet, a few at a time. Later visits only ask about topics with new replies.
+
+**"last reply ?"**
+The forum didn't answer for that topic's replies. It's asked again the next time you open *Latest activity*.
 
 **"Show more comments…" does nothing.**
 A forum bug, also without the extension. See [[Forum Quirks]].
