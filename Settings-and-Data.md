@@ -13,6 +13,7 @@ Everything the extension remembers lives in the forum's own `localStorage` (and 
 | `poe2x:cats` | The forum's category list, so a category page can show the side panel without visiting the landing page first |
 | `poe2x:totals` | Each category's real topic count and when it was read. A count is reused for 10 minutes, then asked for again |
 | `poe2x:activity` | Last-reply times for *Latest activity*: for each topic, its reply count, the time of its newest reply, and when that was read. An entry is reused until the topic's reply count changes; the 1000 most recently read topics are kept |
+| `poe2x:drafts` | Unsent posts, comments and replies: for each one (`post:<type>`, `comment:<topic>` or `comment:<topic>:<comment>`), its title, its text as HTML and when it was last changed. Deleted once posted; drafts older than 30 days are dropped when a forum page opens |
 | `poe2x:bugIntent` (sessionStorage) | Set for a moment by **+ Bug report** so the new-post page can prefill `[Bug] ` |
 
 Changes made in one tab are re-read before writing in another, so two open tabs don't overwrite each other's read state, bookmarks or last-reply times.

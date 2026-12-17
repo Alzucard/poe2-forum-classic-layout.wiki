@@ -35,6 +35,16 @@ The forum has no bug tag, so *Bug Reports* is a virtual category built from:
 
 **+ Bug report** opens the forum's new-post page with `[Bug] ` already in the title. The post itself is filed under the forum's real *Feedback* tag; *Bug Reports* only exists in browsers running this extension.
 
+## Drafts
+
+The forum forgets what you typed as soon as you leave the page or close the comment box, for example with the browser's Back button. The extension keeps a draft of:
+
+- **a new post** (title and text), one per post type,
+- **a comment on a thread**, one per thread,
+- **a reply to a comment**, one per comment.
+
+When you come back to the empty form, the draft is put back with its formatting, and a *Draft restored* note offers **Discard**. A draft is deleted once it is posted, stays if posting fails, and is dropped after 30 days if you never come back to it. Editing an existing comment is not saved as a draft.
+
 ## Display
 
 The *Display* menu holds:
