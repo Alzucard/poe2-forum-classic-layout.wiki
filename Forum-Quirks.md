@@ -30,9 +30,17 @@ The forum's reply folding stores folded comment ids in `localStorage.collapsedCo
 
 Each reply has an invisible full-height collapse strip on its left. The forum also shifts nested replies 24px to the left (`margin-left: -24px`), so a reply's strip sits on top of its parent's: clicking the parent's strip can fold the child instead. Extra compact cancels that shift so each strip is clickable.
 
-## No "last reply" in the feed, no title search
+## No "last reply" in the feed
 
-The topic feed has no last-activity time and the API can't search titles. That's why *Latest activity* reads replies itself, and why filters only see loaded topics ([[Limits]]).
+The topic feed has no last-activity time, and there's no way to sort by it. That's why *Latest activity* reads replies itself ([[Limits]]).
+
+## "Top" isn't the most-voted list
+
+Since December 2026 the forum's *Top* mixes age and votes, so new topics without votes can rank above older popular ones. `top` and `new` are the only orders the API accepts, so the extension shows this order as *Hot* and builds *Top* itself ([[How It Works]]).
+
+## The "All" card isn't a category
+
+The forum's landing page has an *All* card among the category cards, but it opens the forum's Top list (`/community/top`). The extension leaves it out of the side panel, where *All topics* does the job.
 
 ## Occasional refused requests
 

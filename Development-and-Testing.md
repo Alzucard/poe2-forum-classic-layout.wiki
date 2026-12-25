@@ -27,7 +27,7 @@ PW_HEADED=1 npx playwright test        # watch it run
 The tests load the unpacked extension into Chromium and run against the **real forum**, one worker, in order. There are two groups:
 
 - **Live forum:** the API still has the shape the extension expects, pages still have the markup it hooks into, and every feature works on real data.
-- **Mocked forum API:** behaviour that needs controlled data (counts, unread markers, bookmarks, failures and retries), with the API answered by fixtures.
+- **Mocked forum API:** behaviour that needs controlled data (counts, unread markers, bookmarks, failures and retries), with the API answered by fixtures. The forum's own page still gets real data, because it can't draw the simplified test topics; the mock tells its requests from the extension's.
 
 Please keep traffic low: run the suite or a single test, never in a loop.
 

@@ -15,9 +15,20 @@ No build step, no dependencies, no background worker, no extension permissions. 
 
 The extension reads the same internal endpoints the site itself uses:
 
-- `GET /internal-api/community/posts?limit=40&offset=…&sort=new|top` — topic lists, 40 per request (the forum refuses more). A list asks for its **40 newest** topics when you open it, the next 40 with each **Show more**, and the most-voted only once you open *Top*.
+- `GET /internal-api/community/posts?limit=40&offset=…&sort=new|top` — topic lists, 40 per request (the forum refuses more). A list asks for its **40 newest** topics when you open it, the next 40 with each **Show more**, and the forum's Top list (`sort=top`) only once you open *Hot* or *Top*.
+- `GET /internal-api/community/posts?limit=40&offset=…&q=<words>` — the forum's search, only when you press Enter in the filter box.
 - `GET /internal-api/community/posts?limit=1&tags[]=<category>` — only to read a category's real total from the pagination data. A failed total is asked for once more a second later. Each total is reused for 10 minutes, so moving between pages doesn't ask for them again.
 - `GET /internal-api/community/posts/<id>/comments?sort=new&offset=…` — a topic's replies, newest first, 30 top-level comments per page (answers nest inside them). Only *Latest activity* asks for these.
+
+## Hot, Top and remembered topics
+
+`sort=top` is the forum's own ranking, a mix of age and votes. *Hot* keeps that order; *Top* sorts the same topics by votes.
+
+On most category pages (all but *News* and *Patch Notes*) the forum's own page loads the first 40 of that list itself, with exactly the same address. If that happened in the last 10 minutes, the extension reads the answer from the browser's cache (`cache: 'force-cache'`) instead of asking again.
+
+Every topic list the extension loads, search results included, also goes through a small store of the best topics per category ([[Settings and Data]]), which *Top* and *Most replies* add to the loaded topics. They aren't added to the other tabs, so *Latest activity* doesn't read their replies.
+
+**Read older topics once** pages through `sort=new` one request after the other, starting below the topics already loaded. It saves how many of the oldest topics are left after each page, so stopping halfway loses nothing.
 
 ## Latest activity
 
@@ -29,4 +40,4 @@ Each answer is stored with the topic's reply count ([[Settings and Data]]) and r
 
 ## Request budget
 
-Opening a list costs one topic-list request, plus the category totals when they're more than 10 minutes old. Each *Show more*, and opening *Top* the first time, costs one more. Opening a list reads no replies. *Latest activity* adds about one request per loaded topic whose replies it doesn't know yet, and none for topics whose reply count hasn't changed. That can still be more than the forum's own page makes, which is why the [README's disclaimer](https://github.com/Alzucard/poe2-forum-classic-layout#disclaimer) asks you to use it at your own discretion.
+Opening a list costs one topic-list request, plus the category totals when they're more than 10 minutes old. Each *Show more* and each search costs one more, and so does opening *Hot* or *Top* the first time when the forum's page hasn't just loaded that list itself. **Read older topics once** makes at most 25 per click. Opening a list reads no replies. *Latest activity* adds about one request per loaded topic whose replies it doesn't know yet, and none for topics whose reply count hasn't changed. That can still be more than the forum's own page makes, which is why the [README's disclaimer](https://github.com/Alzucard/poe2-forum-classic-layout#disclaimer) asks you to use it at your own discretion.

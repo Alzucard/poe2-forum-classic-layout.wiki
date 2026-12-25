@@ -4,11 +4,17 @@ Everything below works on `pathofexile2.com/community` and its language versions
 
 ## Topic list
 
-- **Tabs:** *New*, *Latest activity* (newest reply first), *Top*, *Most replies*. Pinned topics stay on top.
+- **Tabs:** *New*, *Latest activity* (newest reply first), *Hot* (the forum's own "Top" order, a mix of age and votes), *Top* (most votes) and *Most replies*. Pinned topics stay on top.
 - **Rows** show the title, the author with the topic's votes and posting time next to them, and the reply count on the right. On *Latest activity* the time of the last reply is shown there too.
 - **NEW** badge on topics created in the last 6 hours.
 - **Unread dot** on topics you haven't opened, and a **+N** after the reply count when a topic you've read has new replies.
 - **Show more** loads the next 40 topics from the forum and says how many are left.
+
+## Remembered topics
+
+The forum can't list its most-voted topics: its own "Top" favours recent ones ([[Forum Quirks]]). So *Top* and *Most replies* also show the best topics your browser has loaded on earlier visits, up to 100 by votes and 100 by replies per category.
+
+**Read older topics once** appears below the list on *Top* and *Most replies* in a category. It looks through that category's older topics and remembers the best. The button says how many topics and requests it takes, at most 25 requests per click. The next click continues where the last one stopped, so each topic is read only once. It never runs by itself.
 
 ## Side panel
 
@@ -18,9 +24,17 @@ Everything below works on `pathofexile2.com/community` and its language versions
 
 *My posts* needs your forum name (`Name#1234`). The extension reads it from the profile link in the site header, or asks once and remembers it. A name without `#1234` matches any discriminator.
 
+## Search
+
+Press **Enter** in the filter box to search the forum for the words in it: the open category, or everything on *All topics*.
+
+- It finds **whole words** in titles and texts, and a topic must contain all of them: `vort` doesn't find *vortex*. Put quotes around an exact phrase.
+- Results come 40 at a time, with **Show more** for the rest. They follow the open tab, so *Top* puts the most-voted of the loaded results first.
+- Clear the box to get the list back.
+
 ## Filters
 
-Above the list: a **text filter** (title, the start of the post, and author) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). On *Latest activity* the time range counts a topic's last reply. **Clear filters** resets both.
+Above the list: a **text filter** that works as you type (title, the start of the post, and author) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). On *Latest activity* the time range counts a topic's last reply. **Clear filters** resets both.
 
 ## Bookmarks and read state
 
