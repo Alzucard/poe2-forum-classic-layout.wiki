@@ -30,7 +30,7 @@ The forum's collapse button exists in its normal layout too, as an invisible str
 
 ## Off
 
-The forum's own thread layout, with only the shared theme.
+The forum's own thread layout, unchanged.
 
 ## "Show more comments…" does nothing
 

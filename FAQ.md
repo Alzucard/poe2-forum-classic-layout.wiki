@@ -13,16 +13,22 @@ The forum may have changed. Check the **Forum compatibility** badge in the READM
 Only loaded topics are sorted. Click *Show more* to load older ones. See [[Limits]].
 
 **An old, popular topic isn't on *Top*.**
-The forum has no most-voted list, so *Top* only knows topics your browser has loaded. In a category, click *Read older topics once* below the list. See [[Features]].
+The forum has no most-voted list, so *Top* only knows topics your browser has loaded, now or on earlier visits. In a category, click *Read older topics once* below the list. See [[Features]].
 
 **Search doesn't find part of a word.**
 The forum's search only matches whole words. For the topics already loaded, typing without Enter matches parts of words too.
 
-**"last reply …" stays on screen for a while.**
+**The *Last reply* column shows "…" for a while.**
 *Latest activity* reads the replies of topics it doesn't know yet, a few at a time. Later visits only ask about topics with new replies.
 
-**"last reply ?"**
+**The *Last reply* column shows "?".**
 The forum didn't answer for that topic's replies. It's asked again the next time you open *Latest activity*.
+
+**A topic in the list doesn't exist any more.**
+It's a saved one, shown as your browser last saw it. See [[Limits]].
+
+**How much space do the saved topics take?**
+About 0.5 KB each, so even the whole forum is only some 10 MB. [[Settings and Data]] says how to delete them.
 
 **"Show more comments…" does nothing.**
 A forum bug, also without the extension. See [[Forum Quirks]].

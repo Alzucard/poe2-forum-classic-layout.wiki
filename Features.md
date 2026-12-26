@@ -5,20 +5,28 @@ Everything below works on `pathofexile2.com/community` and its language versions
 ## Topic list
 
 - **Tabs:** *New*, *Latest activity* (newest reply first), *Hot* (the forum's own "Top" order, a mix of age and votes), *Top* (most votes) and *Most replies*. Pinned topics stay on top.
-- **Rows** show the title, the author with the topic's votes and posting time next to them, and the reply count on the right. On *Latest activity* the time of the last reply is shown there too.
-- **NEW** badge on topics created in the last 6 hours.
-- **Unread dot** on topics you haven't opened, and a **+N** after the reply count when a topic you've read has new replies.
+- **Columns:** the topic (title and the start of its text), who posted it and when, votes and replies. *All topics* also has the category, and *Latest activity* the time of the last reply. On a phone all of that stands under the title instead.
+- **Unread topics** have a bright title, topics you've opened a darker one. When a topic you've opened gets new replies, its title is bright again and the reply count says how many, e.g. *31 +3*.
+- **Labels** before a title: *Pinned*, and *Bug* on topics you labelled as a bug report. Names of GGG staff are orange, as on the forum.
 - **Show more** loads the next 40 topics from the forum and says how many are left.
 
-## Remembered topics
+## Saved topics
 
-The forum can't list its most-voted topics: its own "Top" favours recent ones ([[Forum Quirks]]). So *Top* and *Most replies* also show the best topics your browser has loaded on earlier visits, up to 100 by votes and 100 by replies per category.
+Every topic the extension loads is saved in your browser ([[Settings and Data]]). These lists show the saved topics next to the loaded ones, without asking the forum again:
 
-**Read older topics once** appears below the list on *Top* and *Most replies* in a category. It looks through that category's older topics and remembers the best. The button says how many topics and requests it takes, at most 25 requests per click. The next click continues where the last one stopped, so each topic is read only once. It never runs by itself.
+- the *Top* and *Most replies* tabs,
+- the *Bookmarked*, *My posts* and *Bug Reports* views,
+- any list while there is text in the filter box.
+
+*New*, *Hot* and *Latest activity* show only what the forum has now, unless one of those views or the text filter is on. At most 200 saved topics are shown at a time; the count above the list then says e.g. *240 of 400 topics*.
+
+This is also what makes *Top* useful: the forum can't list its most-voted topics, because its own "Top" favours recent ones ([[Forum Quirks]]).
+
+**Read older topics once** is a button below the list. In a category, it appears wherever saved topics are shown, as long as there are older topics left to read. It reads and saves them, at most 25 requests (1000 topics) per click, and says beforehand how many it will be. The next click continues where the last one stopped, so each topic is read only once. It never runs by itself.
 
 ## Side panel
 
-- **+ New thread** opens the forum's own new-post page.
+- **New thread** opens the forum's own new-post page.
 - **Categories** with the forum's real topic count for each.
 - **Views:** *Unread*, *Bookmarked* and *My posts*. They combine: e.g. Unread + Bookmarked shows bookmarked threads that have news.
 
@@ -34,7 +42,7 @@ Press **Enter** in the filter box to search the forum for the words in it: the o
 
 ## Filters
 
-Above the list: a **text filter** that works as you type (title, the start of the post, and author) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). On *Latest activity* the time range counts a topic's last reply. **Clear filters** resets both.
+Above the list: a **text filter** that works as you type (title, the start of the post, and author, in the loaded and saved topics) and a **time range** (*All time*, *Past 24h*, *Past week*, *Past month*). On *Latest activity* the time range counts a topic's last reply. **Clear filters**, offered when no topic matches, resets both and turns the views off.
 
 ## Bookmarks and read state
 
@@ -47,7 +55,7 @@ The forum has no bug tag, so *Bug Reports* is a virtual category built from:
 - titles that start with `[Bug]` or `[Bug Report]` (also `(Bug)`, case-insensitive), and
 - topics you labelled yourself with the bug button that appears on hover.
 
-**+ Bug report** opens the forum's new-post page with `[Bug] ` already in the title. The post itself is filed under the forum's real *Feedback* tag; *Bug Reports* only exists in browsers running this extension.
+**Bug report**, next to *New thread*, opens the forum's new-post page with `[Bug] ` already in the title. The post itself is filed under the forum's real *Feedback* tag; *Bug Reports* only exists in browsers running this extension.
 
 ## Drafts
 
@@ -63,9 +71,9 @@ When you come back to the empty form, the draft is put back with its formatting,
 
 The *Display* menu holds:
 
-- **Density:** comfortable or compact rows.
 - **Font:** forum default or a system font (e.g. Verdana, Monospace). It applies to the list and to thread pages.
+- **Hide excerpts / Show excerpts:** without excerpts each topic takes one line.
 
-## Shared theme
+## Look
 
-Thread pages and the new/edit post forms get the same colours and spacing as the list, so every forum page looks like one site.
+The list is a plain forum table in the forum's own fonts and exact colours, each used for the same thing as on the site. Threads and the new/edit post forms keep the forum's own look; only the compact thread view changes threads ([[Thread View]]).
